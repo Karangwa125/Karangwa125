@@ -1,5 +1,7 @@
-# 💫 About Me:
-am current working in penetration testing,ui/ux development <br><br>
+#  About Me:
+I am a technology enthusiast and aspiring developer passionate about Artificial Intelligence, Cybersecurity, and Web Development. I enjoy building practical tech solutions that solve real problems in my community.
+Currently, I am working on projects such as Cyber Eye Rwanda, a platform focused on cyber threat reporting and digital safety awareness, and experimenting with AI-powered chatbots for home automation that can control IoT devices through voice commands.
+I also build modern web interfaces using HTML, Tailwind CSS, and JavaScript, focusing on creating simple, clean, and user-friendly designs. <br><br>
 
 
 # 💻 Tech Stack:
